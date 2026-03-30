@@ -1,4 +1,4 @@
-# Spplementary material for DESRIST 2026 submission  
+# Supplementary material for DESRIST 2026 submission  
 **"Design Knowledge for Ethical Use of AI in Emergency Medical Dispatch Systems"**
 
 ## Supplementary Materials
